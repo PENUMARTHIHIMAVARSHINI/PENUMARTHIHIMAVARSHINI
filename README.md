@@ -1,148 +1,99 @@
-<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f0c29,50:302b63,100:c084fc&text=Hima%20Varshini&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=AI%20%26%20Data%20Engineer%20%E2%80%A2%20Research%20%E2%86%92%20Production&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="./assets/header.svg" width="100%" alt="hima@varshini — AI & Data Engineer"/>
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=620&lines=building+intelligent+systems+with+data+%26+ML;deep+learning+%E2%80%A2+computer+vision+%E2%80%A2+NLP;cloud+%E2%80%A2+MLOps+%E2%80%A2+scalable+pipelines;turning+research+into+real+products+%E2%9C%A8" alt="Typing SVG"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=c084fc"/></a>
-  <a href="mailto:himapenumarthi@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=f0abfc"/></a>
-  <img src="https://komarev.com/ghpvc/?username=PENUMARTHIHIMAVARSHINI&label=VISITORS&color=302b63&style=for-the-badge"/>
+  <a href="https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/"><img src="https://img.shields.io/badge/linkedin-0b1021?style=flat-square&logo=linkedin&logoColor=7ee7c3&labelColor=0b1021"/></a>
+  &nbsp;
+  <a href="mailto:himapenumarthi@gmail.com"><img src="https://img.shields.io/badge/email-0b1021?style=flat-square&logo=gmail&logoColor=ffcf6b&labelColor=0b1021"/></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=PENUMARTHIHIMAVARSHINI&label=visitors&color=0b1021&style=flat-square"/>
 </p>
 
 <br/>
 
-<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" align="right" width="300" alt="coding"/>
+### `01` &nbsp;·&nbsp; about
 
-### `> whoami`
+I build intelligent systems where **data, models and people** meet, and I enjoy taking ideas from a research notebook all the way to something deployable. Right now that means deep learning for vision and speech, scalable data pipelines, and learning how to run ML properly in the cloud.
 
-```python
-class HimaVarshini:
-    role      = "AI & Data Engineer"
-    education = "Final-year B.Tech · Computer Science & AI"
-    focus     = ["Applied ML", "Data Engineering", "Cloud Systems"]
-    exploring = ["LLMs", "Apache Spark", "Kafka", "MLOps"]
-    open_to   = ["AI Engineer", "Data Engineer"]
+<br/>
 
-    def motto(self):
-        return "Build practical AI. Ship with clarity. Learn in public."
+### `02` &nbsp;·&nbsp; now building
+
+| &nbsp; | project | what it does |
+|:--:|:--|:--|
+| 📜 | **Historical Script Recognition** | deep learning that identifies historical handwritten scripts |
+| 🎙️ | **Dementia Detection from Speech** | ML pipeline that picks up health signals in how people speak |
+| 🧭 | **AI Job Recommendation** | intelligent matching that points people toward the right roles |
+
+<br/>
+
+### `03` &nbsp;·&nbsp; toolkit
+
+<table>
+<tr>
+<td width="160"><code>languages</code></td>
+<td>
+<img src="https://img.shields.io/badge/python-11172e?style=flat-square&logo=python&logoColor=7ee7c3"/>
+<img src="https://img.shields.io/badge/java-11172e?style=flat-square&logo=openjdk&logoColor=7ee7c3"/>
+<img src="https://img.shields.io/badge/c++-11172e?style=flat-square&logo=cplusplus&logoColor=7ee7c3"/>
+<img src="https://img.shields.io/badge/javascript-11172e?style=flat-square&logo=javascript&logoColor=7ee7c3"/>
+<img src="https://img.shields.io/badge/typescript-11172e?style=flat-square&logo=typescript&logoColor=7ee7c3"/>
+</td>
+</tr>
+<tr>
+<td><code>ml / ai</code></td>
+<td>
+<img src="https://img.shields.io/badge/pytorch-11172e?style=flat-square&logo=pytorch&logoColor=ffcf6b"/>
+<img src="https://img.shields.io/badge/tensorflow-11172e?style=flat-square&logo=tensorflow&logoColor=ffcf6b"/>
+<img src="https://img.shields.io/badge/scikit--learn-11172e?style=flat-square&logo=scikitlearn&logoColor=ffcf6b"/>
+<img src="https://img.shields.io/badge/opencv-11172e?style=flat-square&logo=opencv&logoColor=ffcf6b"/>
+<img src="https://img.shields.io/badge/hugging%20face-11172e?style=flat-square&logo=huggingface&logoColor=ffcf6b"/>
+</td>
+</tr>
+<tr>
+<td><code>data</code></td>
+<td>
+<img src="https://img.shields.io/badge/pandas-11172e?style=flat-square&logo=pandas&logoColor=6ea8ff"/>
+<img src="https://img.shields.io/badge/apache%20spark-11172e?style=flat-square&logo=apachespark&logoColor=6ea8ff"/>
+<img src="https://img.shields.io/badge/kafka-11172e?style=flat-square&logo=apachekafka&logoColor=6ea8ff"/>
+</td>
+</tr>
+<tr>
+<td><code>cloud / web</code></td>
+<td>
+<img src="https://img.shields.io/badge/aws-11172e?style=flat-square&logo=amazonwebservices&logoColor=b48cff"/>
+<img src="https://img.shields.io/badge/docker-11172e?style=flat-square&logo=docker&logoColor=b48cff"/>
+<img src="https://img.shields.io/badge/fastapi-11172e?style=flat-square&logo=fastapi&logoColor=b48cff"/>
+<img src="https://img.shields.io/badge/react-11172e?style=flat-square&logo=react&logoColor=b48cff"/>
+<img src="https://img.shields.io/badge/next.js-11172e?style=flat-square&logo=nextdotjs&logoColor=b48cff"/>
+<img src="https://img.shields.io/badge/node.js-11172e?style=flat-square&logo=nodedotjs&logoColor=b48cff"/>
+<img src="https://img.shields.io/badge/git-11172e?style=flat-square&logo=git&logoColor=b48cff"/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+### `04` &nbsp;·&nbsp; currently learning
+
+```diff
++ LLM workflows & prompt-driven applications
++ distributed data processing & pipeline orchestration
++ better deployment practices for ML systems
++ turning research projects into polished products
 ```
 
-<br clear="right"/>
+<br/>
 
-<!-- ═══════════════════════════  NOW  ═══════════════════════════ -->
-### ✦ &nbsp;What I'm working on
+### `05` &nbsp;·&nbsp; principle
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<h3>📜</h3>
-<b>Historical Script Recognition</b><br/>
-<sub>Deep learning models that identify historical handwritten scripts</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>🧠</h3>
-<b>Dementia Detection from Speech</b><br/>
-<sub>ML pipeline that reads health signals from speech</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>💼</h3>
-<b>AI Job Recommendation</b><br/>
-<sub>Intelligent matching platform for career guidance</sub>
-</td>
-</tr>
-</table>
+> **Build practical AI, ship with clarity, and keep learning in public.**
+>
+> Always open to collaborating on AI, data engineering and research-to-product ideas. The fastest way to reach me is [email](mailto:himapenumarthi@gmail.com) or [LinkedIn](https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/).
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🔬 Research + Build**
-- Deep learning for vision & speech
-- LLM-driven exploration & GenAI
-- Experiments that become usable tools
-
-</td>
-<td width="50%" valign="top">
-
-**⚙️ Systems + Deployment**
-- Scalable data pipelines & automation
-- Cloud-ready ML workflows & MLOps
-- Clean APIs, production-minded design
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
-### ✦ &nbsp;Tech stack
-
-<p align="center"><sub><b>LANGUAGES</b></sub><br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark"/>
-</p>
-
-<p align="center"><sub><b>AI · ML · DATA</b></sub><br/><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=dark"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Pandas-1e1b3a?style=flat-square&logo=pandas&logoColor=c084fc"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-1e1b3a?style=flat-square&logo=huggingface&logoColor=f0abfc"/>
-  <img src="https://img.shields.io/badge/Apache%20Spark-1e1b3a?style=flat-square&logo=apachespark&logoColor=c084fc"/>
-  <img src="https://img.shields.io/badge/Kafka-1e1b3a?style=flat-square&logo=apachekafka&logoColor=f0abfc"/>
-</p>
-
-<p align="center"><sub><b>CLOUD · WEB · TOOLS</b></sub><br/><br/>
-  <img src="https://skillicons.dev/icons?i=aws,docker,fastapi,react,nextjs,nodejs,git,github,vscode&theme=dark"/>
-</p>
-
-<!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
-### ✦ &nbsp;GitHub, in numbers
+<br/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PENUMARTHIHIMAVARSHINI&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=f0abfc&text_color=c9d1d9&ring_color=c084fc&rank_icon=github"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PENUMARTHIHIMAVARSHINI&layout=compact&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=c9d1d9"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PENUMARTHIHIMAVARSHINI&hide_border=true&background=0d1117&ring=c084fc&fire=f0abfc&currStreakLabel=c084fc&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=302b63"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PENUMARTHIHIMAVARSHINI&bg_color=0d1117&color=c9d1d9&line=c084fc&point=f0abfc&area=true&area_color=302b63&hide_border=true"/>
-</p>
-
-<!-- ═══════════════════════════  INTERESTS  ═══════════════════════════ -->
-### ✦ &nbsp;Interests & currently learning
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-302b63?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-3b2f7a?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-4c3594?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NLP-6b3fb0?style=for-the-badge"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Generative%20AI-8b4fd0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data%20Engineering-a35fe6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Cloud%20Computing-b46ff2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MLOps-c084fc?style=for-the-badge"/>
-</p>
-
-> 🌱 **Learning now:** LLM workflows & prompt-driven apps · distributed data processing & orchestration · better deployment for ML systems · making research projects production-ready
-
-<!-- ═══════════════════════════  CONNECT  ═══════════════════════════ -->
-### ✦ &nbsp;Let's build something
-
-<p align="center">
-  <i>Always open to collaborating on AI, data engineering, and research-to-product ideas.</i>
-  <br/><br/>
-  <a href="mailto:himapenumarthi@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-c084fc?style=for-the-badge&logo=gmail&logoColor=0d1117&labelColor=c084fc"/></a>
-  <a href="https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/"><img src="https://img.shields.io/badge/Connect-302b63?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:c084fc,50:302b63,100:0f0c29" width="100%"/>
+  <img src="./assets/footer.svg" width="100%" alt="thanks for stopping by"/>
 </p>
