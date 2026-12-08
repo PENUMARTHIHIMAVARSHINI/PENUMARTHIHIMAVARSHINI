@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90">
+  <style>
+    .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; fill: #8a93b8; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect x="2" y="2" width="996" height="86" rx="14" fill="#0b1021" stroke="#1f2747" stroke-width="2"/>
+  <text x="500" y="52" text-anchor="middle" class="t"><tspan fill="#ffcf6b">$</tspan> echo "thanks for stopping by — let's build something useful" <tspan class="cur" fill="#7ee7c3">▍</tspan></text>
+</svg>
