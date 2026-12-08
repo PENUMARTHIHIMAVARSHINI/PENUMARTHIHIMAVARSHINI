@@ -54,14 +54,14 @@
     <text x="0" y="261" class="t l l6"><tspan class="k">exploring </tspan><tspan class="d">│ </tspan>LLMs · Spark · Kafka · MLOps</text>
     <text x="0" y="288" class="t l l7"><tspan class="k">building  </tspan><tspan class="d">│ </tspan>vision &amp; speech models</text>
     <text x="0" y="315" class="t l l8"><tspan class="k">open to   </tspan><tspan class="d">│ </tspan><tspan class="a">AI / Data Engineer roles</tspan></text>
-    <g class="l l9" transform="translate(0,338)">
+    <g class="l l9"><g transform="translate(0,338)">
       <rect x="0"   width="34" height="14" rx="3" fill="#ff6b81"/>
       <rect x="40"  width="34" height="14" rx="3" fill="#ffcf6b"/>
       <rect x="80"  width="34" height="14" rx="3" fill="#7ee7c3"/>
       <rect x="120" width="34" height="14" rx="3" fill="#6ea8ff"/>
       <rect x="160" width="34" height="14" rx="3" fill="#b48cff"/>
       <rect x="200" width="34" height="14" rx="3" fill="#c8d3f5"/>
-    </g>
+    </g></g>
     <text x="0" y="388" class="t l l10"><tspan class="a">$</tspan> <tspan class="m">ship --with-clarity</tspan> <tspan class="cur k">▍</tspan></text>
   </g>
 </svg>
