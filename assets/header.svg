@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1000" height="420" viewBox="0 0 1000 420">
+  <defs>
+    <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ee7c3"/>
+      <stop offset="1" stop-color="#ffcf6b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#7ee7c3" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7ee7c3" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .t  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 17px; fill: #c8d3f5; }
+      .k  { fill: #7ee7c3; }
+      .d  { fill: #3b4470; }
+      .a  { fill: #ffcf6b; }
+      .m  { fill: #8a93b8; }
+      .l  { opacity: 0; animation: in .35s ease-out forwards; }
+      .l1{animation-delay:.3s}.l2{animation-delay:.6s}.l3{animation-delay:.8s}.l4{animation-delay:1.0s}
+      .l5{animation-delay:1.2s}.l6{animation-delay:1.4s}.l7{animation-delay:1.6s}.l8{animation-delay:1.8s}
+      .l9{animation-delay:2.0s}.l10{animation-delay:2.3s}
+      @keyframes in { from { opacity:0; transform: translateX(-6px);} to { opacity:1; transform:none;} }
+      .cur { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .pulse { animation: pulse 4s ease-in-out infinite; transform-origin: 190px 235px; }
+      @keyframes pulse { 50% { opacity: .55; } }
+    </style>
+  </defs>
+
+  <!-- window -->
+  <rect x="4" y="4" width="992" height="412" rx="16" fill="#0b1021" stroke="#1f2747" stroke-width="2"/>
+  <rect x="4" y="4" width="992" height="412" rx="16" fill="url(#glow)"/>
+  <path d="M4 20 a16 16 0 0 1 16 -16 h960 a16 16 0 0 1 16 16 v26 h-992z" fill="#11172e"/>
+  <circle cx="30" cy="25" r="6.5" fill="#ff6b81"/>
+  <circle cx="52" cy="25" r="6.5" fill="#ffcf6b"/>
+  <circle cx="74" cy="25" r="6.5" fill="#7ee7c3"/>
+  <text x="500" y="30" text-anchor="middle" class="t m" style="font-size:14px">hima@varshini: ~</text>
+
+  <!-- monogram -->
+  <g class="pulse">
+    <rect x="90" y="135" width="200" height="200" rx="28" fill="none" stroke="url(#mono)" stroke-width="3"/>
+    <rect x="104" y="149" width="172" height="172" rx="20" fill="#11172e"/>
+  </g>
+  <text x="190" y="262" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="84" font-weight="700" fill="url(#mono)">HV</text>
+  <text x="190" y="370" text-anchor="middle" class="t m" style="font-size:13px">// ai · data · cloud</text>
+
+  <!-- info -->
+  <g transform="translate(360,0)">
+    <text x="0" y="92" class="t l l1"><tspan class="a">$</tspan> whoami</text>
+    <text x="0" y="128" class="t l l2" style="font-size:24px;font-weight:700"><tspan class="k">hima</tspan><tspan class="m">@</tspan><tspan class="a">varshini</tspan></text>
+    <text x="0" y="150" class="t d l l2">────────────────────────────────────</text>
+    <text x="0" y="180" class="t l l3"><tspan class="k">role      </tspan><tspan class="d">│ </tspan>AI &amp; Data Engineer</text>
+    <text x="0" y="207" class="t l l4"><tspan class="k">education </tspan><tspan class="d">│ </tspan>B.Tech CSE (AI) · final year</text>
+    <text x="0" y="234" class="t l l5"><tspan class="k">focus     </tspan><tspan class="d">│ </tspan>applied ML · data eng · cloud</text>
+    <text x="0" y="261" class="t l l6"><tspan class="k">exploring </tspan><tspan class="d">│ </tspan>LLMs · Spark · Kafka · MLOps</text>
+    <text x="0" y="288" class="t l l7"><tspan class="k">building  </tspan><tspan class="d">│ </tspan>vision &amp; speech models</text>
+    <text x="0" y="315" class="t l l8"><tspan class="k">open to   </tspan><tspan class="d">│ </tspan><tspan class="a">AI / Data Engineer roles</tspan></text>
+    <g class="l l9" transform="translate(0,338)">
+      <rect x="0"   width="34" height="14" rx="3" fill="#ff6b81"/>
+      <rect x="40"  width="34" height="14" rx="3" fill="#ffcf6b"/>
+      <rect x="80"  width="34" height="14" rx="3" fill="#7ee7c3"/>
+      <rect x="120" width="34" height="14" rx="3" fill="#6ea8ff"/>
+      <rect x="160" width="34" height="14" rx="3" fill="#b48cff"/>
+      <rect x="200" width="34" height="14" rx="3" fill="#c8d3f5"/>
+    </g>
+    <text x="0" y="388" class="t l l10"><tspan class="a">$</tspan> <tspan class="m">ship --with-clarity</tspan> <tspan class="cur k">▍</tspan></text>
+  </g>
+</svg>
