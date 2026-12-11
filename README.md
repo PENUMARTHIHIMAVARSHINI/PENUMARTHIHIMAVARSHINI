@@ -95,7 +95,23 @@ open_to:    AI Engineer & Data Engineer roles, research collaborations
 
 <br/>
 
-### `04` &nbsp;·&nbsp; currently learning
+### `04` &nbsp;·&nbsp; activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PENUMARTHIHIMAVARSHINI/PENUMARTHIHIMAVARSHINI/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PENUMARTHIHIMAVARSHINI/PENUMARTHIHIMAVARSHINI/output/snake-light.svg"/>
+    <img src="https://raw.githubusercontent.com/PENUMARTHIHIMAVARSHINI/PENUMARTHIHIMAVARSHINI/output/snake-dark.svg" width="100%" alt="contribution snake"/>
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=PENUMARTHIHIMAVARSHINI&hide_border=true&border_radius=14&background=0b1021&ring=7ee7c3&fire=ffcf6b&currStreakLabel=7ee7c3&sideLabels=c8d3f5&currStreakNum=ffffff&sideNums=ffffff&dates=8a93b8&stroke=1f2747" width="80%" alt="streak stats"/>
+</p>
+
+<br/>
+
+### `05` &nbsp;·&nbsp; currently learning
 
 ```diff
 + LLM workflows & prompt-driven applications
@@ -106,7 +122,7 @@ open_to:    AI Engineer & Data Engineer roles, research collaborations
 
 <br/>
 
-### `05` &nbsp;·&nbsp; let's connect
+### `06` &nbsp;·&nbsp; let's connect
 
 > **Build practical AI, ship with clarity, and keep learning in public.**
 >
