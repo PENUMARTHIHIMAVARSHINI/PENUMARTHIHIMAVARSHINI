@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ee7c3"/><stop offset="1" stop-color="#ffcf6b"/></linearGradient>
+    <style>
+      .n { font: 700 17px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #7ee7c3; }
+      .r { font: 12px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #5b6491; }
+      .d { font: 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c8d3f5; }
+      .m { font: 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8a93b8; }
+      .card { animation: fade .6s ease-out both; }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+  </defs>
+  <g class="card">
+    <rect x="1" y="1" width="418" height="178" rx="14" fill="#0b1021" stroke="#1f2747" stroke-width="2"/>
+    <rect x="1" y="22" width="3" height="136" rx="1.5" fill="url(#bar)"/>
+    <path d="M28 26h12a2 2 0 0 1 2 2v14l-4-3-4 3V26z" fill="none" stroke="#ffcf6b" stroke-width="1.6" stroke-linejoin="round"/>
+    <text x="52" y="40" class="n">Dementia Detection</text>
+    <text x="392" y="40" text-anchor="end" style="font: 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:#ffcf6b">↗</text>
+    <text x="28" y="62" class="r">Dementia-</text>
+    <text x="28" y="86" class="d">Speech processing project that detects signs of</text><text x="28" y="106" class="d">dementia from voice recordings.</text>
+    <circle cx="34" cy="156" r="5.5" fill="#DA5B0B"/>
+    <text x="46" y="160" class="m">Jupyter Notebook</text>
+    <text x="392" y="160" text-anchor="end" class="m">speech · ml</text>
+  </g>
+</svg>
