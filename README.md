@@ -3,28 +3,46 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/"><img src="https://img.shields.io/badge/linkedin-0b1021?style=flat-square&logo=linkedin&logoColor=7ee7c3&labelColor=0b1021"/></a>
-  &nbsp;
-  <a href="mailto:himapenumarthi@gmail.com"><img src="https://img.shields.io/badge/email-0b1021?style=flat-square&logo=gmail&logoColor=ffcf6b&labelColor=0b1021"/></a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=PENUMARTHIHIMAVARSHINI&label=visitors&color=0b1021&style=flat-square"/>
+  <a href="https://penumarthihimavarshini.github.io/"><img src="https://img.shields.io/badge/portfolio-0b1021?style=for-the-badge&logo=githubpages&logoColor=7ee7c3"/></a>
+  <a href="https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/"><img src="https://img.shields.io/badge/linkedin-0b1021?style=for-the-badge&logo=linkedin&logoColor=7ee7c3"/></a>
+  <a href="mailto:himapenumarthi@gmail.com"><img src="https://img.shields.io/badge/email-0b1021?style=for-the-badge&logo=gmail&logoColor=ffcf6b"/></a>
+  <a href="https://github.com/PENUMARTHIHIMAVARSHINI?tab=followers"><img src="https://img.shields.io/github/followers/PENUMARTHIHIMAVARSHINI?style=for-the-badge&logo=github&logoColor=ffcf6b&label=followers&labelColor=0b1021&color=11172e"/></a>
+  <img src="https://komarev.com/ghpvc/?username=PENUMARTHIHIMAVARSHINI&label=VISITORS&color=11172e&style=for-the-badge"/>
 </p>
 
 <br/>
 
 ### `01` &nbsp;·&nbsp; about
 
-I build intelligent systems where **data, models and people** meet, and I enjoy taking ideas from a research notebook all the way to something deployable. Right now that means deep learning for vision and speech, scalable data pipelines, and learning how to run ML properly in the cloud.
+I build intelligent systems where **data, models and people** meet, and I enjoy taking an idea from a research notebook all the way to something deployable. My work spans **speech and audio ML, NLP, computer vision and data engineering**.
+
+```yaml
+based_in:   Bengaluru, India
+working_on: speech-based health signals · historical script recognition · GenAI
+toolbox:    Python · PyTorch · TensorFlow · Spark · Kafka · AWS · Docker
+open_to:    AI Engineer & Data Engineer roles, research collaborations
+```
 
 <br/>
 
-### `02` &nbsp;·&nbsp; now building
+### `02` &nbsp;·&nbsp; featured work
 
-| &nbsp; | project | what it does |
-|:--:|:--|:--|
-| 📜 | **Historical Script Recognition** | deep learning that identifies historical handwritten scripts |
-| 🎙️ | **Dementia Detection from Speech** | ML pipeline that picks up health signals in how people speak |
-| 🧭 | **AI Job Recommendation** | intelligent matching that points people toward the right roles |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/PENUMARTHIHIMAVARSHINI/Dementia-"><img src="./assets/cards/dementia.svg" width="100%" alt="Dementia Detection"/></a></td>
+<td width="50%"><a href="https://github.com/PENUMARTHIHIMAVARSHINI/Speech-Processing-Journal-Project"><img src="./assets/cards/speech-journal.svg" width="100%" alt="Multimodal Speech Research"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/PENUMARTHIHIMAVARSHINI/Auralize-Text-to-Tune"><img src="./assets/cards/auralize.svg" width="100%" alt="Auralize: Text to Tune"/></a></td>
+<td width="50%"><a href="https://github.com/PENUMARTHIHIMAVARSHINI/ResumeScreeningUsingNLP"><img src="./assets/cards/resume.svg" width="100%" alt="Resume Screening with NLP"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/PENUMARTHIHIMAVARSHINI/Flam_AI_R-D_Assignment"><img src="./assets/cards/curve.svg" width="100%" alt="Parametric Curve Recovery"/></a></td>
+<td width="50%"><a href="https://penumarthihimavarshini.github.io/"><img src="./assets/cards/portfolio.svg" width="100%" alt="Portfolio Website"/></a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Also in progress: <b>Historical Script Recognition</b> with deep learning, and an <b>AI job recommendation</b> platform.</sub></p>
 
 <br/>
 
@@ -32,7 +50,7 @@ I build intelligent systems where **data, models and people** meet, and I enjoy 
 
 <table>
 <tr>
-<td width="160"><code>languages</code></td>
+<td width="150"><code>languages</code></td>
 <td>
 <img src="https://img.shields.io/badge/python-11172e?style=flat-square&logo=python&logoColor=7ee7c3"/>
 <img src="https://img.shields.io/badge/java-11172e?style=flat-square&logo=openjdk&logoColor=7ee7c3"/>
@@ -49,12 +67,14 @@ I build intelligent systems where **data, models and people** meet, and I enjoy 
 <img src="https://img.shields.io/badge/scikit--learn-11172e?style=flat-square&logo=scikitlearn&logoColor=ffcf6b"/>
 <img src="https://img.shields.io/badge/opencv-11172e?style=flat-square&logo=opencv&logoColor=ffcf6b"/>
 <img src="https://img.shields.io/badge/hugging%20face-11172e?style=flat-square&logo=huggingface&logoColor=ffcf6b"/>
+<img src="https://img.shields.io/badge/jupyter-11172e?style=flat-square&logo=jupyter&logoColor=ffcf6b"/>
 </td>
 </tr>
 <tr>
 <td><code>data</code></td>
 <td>
 <img src="https://img.shields.io/badge/pandas-11172e?style=flat-square&logo=pandas&logoColor=6ea8ff"/>
+<img src="https://img.shields.io/badge/numpy-11172e?style=flat-square&logo=numpy&logoColor=6ea8ff"/>
 <img src="https://img.shields.io/badge/apache%20spark-11172e?style=flat-square&logo=apachespark&logoColor=6ea8ff"/>
 <img src="https://img.shields.io/badge/kafka-11172e?style=flat-square&logo=apachekafka&logoColor=6ea8ff"/>
 </td>
@@ -80,17 +100,17 @@ I build intelligent systems where **data, models and people** meet, and I enjoy 
 ```diff
 + LLM workflows & prompt-driven applications
 + distributed data processing & pipeline orchestration
-+ better deployment practices for ML systems
++ deployment and monitoring for ML systems (MLOps)
 + turning research projects into polished products
 ```
 
 <br/>
 
-### `05` &nbsp;·&nbsp; principle
+### `05` &nbsp;·&nbsp; let's connect
 
 > **Build practical AI, ship with clarity, and keep learning in public.**
 >
-> Always open to collaborating on AI, data engineering and research-to-product ideas. The fastest way to reach me is [email](mailto:himapenumarthi@gmail.com) or [LinkedIn](https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/).
+> I'm always open to collaborating on AI, data engineering and research-to-product ideas. Explore my [portfolio](https://penumarthihimavarshini.github.io/), or reach me by [email](mailto:himapenumarthi@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/penumarthi-hima-varshini-511b4a31a/).
 
 <br/>
 
